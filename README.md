@@ -48,12 +48,12 @@ Total: **13,865** lines of code across **149** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 8 | 0 | 1 | 0 | 13 |
-| last60d | 2026-09-29 | 1 | 8 | 0 | 1 | 1 | 13 |
-| 90d | 2026-08-30 | 1 | 9 | 1 | 1 | 1 | 13 |
-| last180d | 2026-06-01 | 1 | 18 | 4 | 6 | 1 | 24 |
-| 360d | 2025-12-03 | 8 | 84 | 8 | 33 | 3 | 109 |
-| last720d | 2024-12-08 | 16 | 111 | 8 | 45 | 4 | 226 |
+| 30d | 2026-10-30 | 1 | 8 | 0 | 1 | 0 | 0 |
+| last60d | 2026-09-30 | 1 | 8 | 0 | 1 | 1 | 0 |
+| 90d | 2026-08-31 | 1 | 9 | 1 | 1 | 1 | 0 |
+| last180d | 2026-06-02 | 1 | 18 | 4 | 6 | 1 | 0 |
+| 360d | 2025-12-04 | 8 | 84 | 8 | 33 | 3 | 0 |
+| last720d | 2024-12-09 | 16 | 111 | 8 | 45 | 4 | 226 |
 
 ## Release assets
 
@@ -75,16 +75,6 @@ Total: **13,865** lines of code across **149** files in the top 5 languages.
 | [sha256sum.txt](https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/sha256sum.txt) | 565 B | `other` |
 | [sha512sum.txt](https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/sha512sum.txt) | 949 B | `other` |
 
-## Distribution status
-
-Reported by **17** distros on [repology.org](https://repology.org/project/parallel-disk-usage). **3** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.24.0` | ⚠️ outdated |
-| Homebrew | `0.24.1` | ✅ latest |
-| Nix unstable | `0.24.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for parallel-disk-usage lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `parallel-disk-usage` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +84,4 @@ Install metadata for parallel-disk-usage lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:07:23Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:16:02Z._
