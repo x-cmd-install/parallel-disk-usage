@@ -126,9 +126,9 @@
 - repo: nix_unstable
   srcname: parallel-disk-usage
   visiblename: parallel-disk-usage
-  version: 0.24.0
+  version: 0.24.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Highly parallelized, blazing fast directory tree analyzer
   maintainers:
     - peret@github
