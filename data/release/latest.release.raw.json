@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3469,
       "digest": "sha256:9d88e3018d998b1133935c6b2f5f18a2522c39c7b7693837a1afcf97048b3715",
-      "download_count": 28,
+      "download_count": 29,
       "created_at": "2026-11-22T18:33:44Z",
       "updated_at": "2026-11-22T18:33:44Z",
       "browser_download_url": "https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/completion.bash"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4062,
       "digest": "sha256:d9887c6579ccd5e31ecf9bb7af4472898bfcb027a378c23c87f206a7166b0177",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-11-22T18:33:46Z",
       "updated_at": "2026-11-22T18:33:46Z",
       "browser_download_url": "https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/completion.zsh"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4298535,
       "digest": "sha256:344c07eb232eba44a4fa4c6d92a7f6ee3ed75e2ae1d93dfdb61870cb6f3a121a",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-11-22T18:33:35Z",
       "updated_at": "2026-11-22T18:33:35Z",
       "browser_download_url": "https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/pdu-x86_64-pc-windows-gnu.exe"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1561088,
       "digest": "sha256:affc289834e9666330bad75c7eaf61048f4ade6909e71de57965e5aea53b019a",
-      "download_count": 62,
+      "download_count": 63,
       "created_at": "2026-11-22T18:33:36Z",
       "updated_at": "2026-11-22T18:33:37Z",
       "browser_download_url": "https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/pdu-x86_64-pc-windows-msvc.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2197592,
       "digest": "sha256:072b138f3d5e8ec933cff6312b19837dba1cf1af548ab4eaf6bfe197fc68a1a1",
-      "download_count": 133,
+      "download_count": 138,
       "created_at": "2026-11-22T18:33:35Z",
       "updated_at": "2026-11-22T18:33:35Z",
       "browser_download_url": "https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/pdu-x86_64-unknown-linux-gnu"
