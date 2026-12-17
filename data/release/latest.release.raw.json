@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 23547,
       "digest": "sha256:5655ea8e73108a47f33cd2673f96499503eae97a096ebc49ee9dd07abdccaf33",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-11-22T18:38:18Z",
       "updated_at": "2026-11-22T18:38:18Z",
       "browser_download_url": "https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/benchmark-reports.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2043288,
       "digest": "sha256:185488ce9b5d5a5852659a79d4aac709dcc8bf23f8e5069a5d1132db827fed1f",
-      "download_count": 26,
+      "download_count": 28,
       "created_at": "2026-11-22T18:33:39Z",
       "updated_at": "2026-11-22T18:33:39Z",
       "browser_download_url": "https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/pdu-x86_64-apple-darwin"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2197592,
       "digest": "sha256:072b138f3d5e8ec933cff6312b19837dba1cf1af548ab4eaf6bfe197fc68a1a1",
-      "download_count": 145,
+      "download_count": 147,
       "created_at": "2026-11-22T18:33:35Z",
       "updated_at": "2026-11-22T18:33:35Z",
       "browser_download_url": "https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/pdu-x86_64-unknown-linux-gnu"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2266064,
       "digest": "sha256:733dcf2fa5ebc7a40f0896e40d3378cede7204d0ed6c825722915c28f50b3802",
-      "download_count": 59,
+      "download_count": 60,
       "created_at": "2026-11-22T18:33:34Z",
       "updated_at": "2026-11-22T18:33:35Z",
       "browser_download_url": "https://github.com/KSXGitHub/parallel-disk-usage/releases/download/0.24.1/pdu-x86_64-unknown-linux-musl"
