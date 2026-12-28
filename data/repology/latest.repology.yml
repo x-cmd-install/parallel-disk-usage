@@ -1,20 +1,31 @@
-- repo: nix_stable_26_11
+- repo: manjaro_testing
+  subrepo: extra
   srcname: parallel-disk-usage
+  binname: parallel-disk-usage
   visiblename: parallel-disk-usage
-  version: 0.24.1
-  origversion: null
-  status: newest
-  summary: Highly parallelized, blazing fast directory tree analyzer
-  maintainers:
-    - peret@github
+  version: 0.24.0
+  origversion: 0.24.0-1
+  status: outdated
+  summary: Summarize disk usage of the set of files, recursively for directories
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: parallel-disk-usage
+  binname: parallel-disk-usage
+  visiblename: parallel-disk-usage
+  version: 0.24.0
+  origversion: 0.24.0-2
+  status: outdated
+  summary: Summarize disk usage of the set of files, recursively for directories
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_05
   srcname: parallel-disk-usage
   visiblename: parallel-disk-usage
-  version: 0.24.1
+  version: 0.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Highly parallelized, blazing fast directory tree analyzer
   maintainers:
     - peret@github
@@ -26,7 +37,7 @@
   binname: parallel-disk-usage
   visiblename: parallel-disk-usage
   version: 0.24.0
-  origversion: 0.24.0-1
+  origversion: 0.24.0-2
   status: outdated
   summary: Summarize disk usage of the set of files, recursively for directories
   licenses:
@@ -66,39 +77,6 @@
   origversion: 0.24.0-1
   status: outdated
   summary: Summarize disk usage of the set of files, recursively for directories
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: parallel-disk-usage
-  binname: parallel-disk-usage
-  visiblename: parallel-disk-usage
-  version: 0.24.0
-  origversion: 0.24.0-1
-  status: outdated
-  summary: Summarize disk usage of the set of files, recursively for directories
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: parallel-disk-usage
-  binname: parallel-disk-usage
-  visiblename: parallel-disk-usage
-  version: 0.24.0
-  origversion: 0.24.0-1
-  status: outdated
-  summary: Summarize disk usage of the set of files, recursively for directories
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_05
-  srcname: parallel-disk-usage
-  visiblename: parallel-disk-usage
-  version: 0.9.2
-  origversion: null
-  status: outdated
-  summary: Highly parallelized, blazing fast directory tree analyzer
-  maintainers:
-    - peret@github
   licenses:
     - Apache-2.0
 - repo: nix_stable_24_11
@@ -145,6 +123,28 @@
     - peret@github
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: parallel-disk-usage
+  visiblename: parallel-disk-usage
+  version: 0.24.1
+  origversion: null
+  status: newest
+  summary: Highly parallelized, blazing fast directory tree analyzer
+  maintainers:
+    - peret@github
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: parallel-disk-usage
+  visiblename: parallel-disk-usage
+  version: 0.24.1
+  origversion: null
+  status: newest
+  summary: Highly parallelized, blazing fast directory tree analyzer
+  maintainers:
+    - peret@github
+  licenses:
+    - Apache-2.0
 - repo: pkgsrc_2026_2
   srcname: sysutils/parallel-disk-usage
   binname: parallel-disk-usage
@@ -181,3 +181,15 @@
     - pkgsrc-users@netbsd.org
   categories:
     - sysutils
+- repo: vaur
+  srcname: parallel-disk-usage-bin
+  binname: parallel-disk-usage-bin
+  visiblename: parallel-disk-usage-bin
+  version: 0.24.1
+  origversion: 0.24.1-1
+  status: newest
+  summary: Summarize disk usage of the set of files, recursively for directories.
+  maintainers:
+    - hvksmr1996@aur
+  licenses:
+    - Apache-2.0
