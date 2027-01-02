@@ -48,12 +48,12 @@ Total: **13,865** lines of code across **149** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 1 | 8 | 0 | 1 | 0 | 13 |
-| 90d | 2026-10-03 | 1 | 8 | 0 | 1 | 1 | 13 |
-| last180d | 2026-07-05 | 1 | 15 | 3 | 1 | 1 | 21 |
-| 360d | 2026-01-06 | 8 | 81 | 8 | 33 | 3 | 106 |
-| last720d | 2025-01-11 | 16 | 111 | 8 | 44 | 4 | 226 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 1 | 8 | 0 | 1 | 0 | 13 |
+| 90d | 2026-10-04 | 1 | 8 | 0 | 1 | 1 | 13 |
+| last180d | 2026-07-06 | 1 | 15 | 3 | 1 | 1 | 21 |
+| 360d | 2026-01-07 | 8 | 81 | 8 | 33 | 3 | 106 |
+| last720d | 2025-01-12 | 16 | 111 | 8 | 44 | 4 | 226 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for parallel-disk-usage lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:47:32Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:11:40Z._
